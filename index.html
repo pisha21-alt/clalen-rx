@@ -23,7 +23,7 @@
   .top-sub{font-size:11px;color:rgba(255,255,255,.75);margin-top:1px}
 
   /* ── 스크롤 본문 ── */
-  .body{padding:16px 16px calc(env(safe-area-inset-bottom)+80px);max-width:520px;margin:0 auto}
+  .body{padding:16px 16px calc(env(safe-area-inset-bottom)+16px);max-width:520px;margin:0 auto}
 
   /* ── 카드 ── */
   .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
@@ -53,8 +53,8 @@
   .chip{padding:5px 11px;font-size:12px;border:1.5px solid #dde1e9;border-radius:20px;cursor:pointer;background:#fff;color:#666;font-family:inherit;font-weight:400;transition:all .15s}
 
   /* ── 실행 버튼 ── */
-  .run-btn{position:fixed;bottom:0;left:0;right:0;padding:16px 16px calc(env(safe-area-inset-bottom)+16px);background:linear-gradient(to top,#f4f6f9 70%,transparent);pointer-events:none}
-  .run-btn button{width:100%;max-width:520px;display:block;margin:0 auto;padding:14px;font-size:15px;font-weight:600;border:none;border-radius:12px;background:#185FA5;color:#fff;cursor:pointer;pointer-events:all;font-family:inherit;box-shadow:0 4px 12px rgba(24,95,165,.35)}
+  .run-btn{margin-bottom:12px}
+  .run-btn button{width:100%;padding:14px;font-size:15px;font-weight:600;border:none;border-radius:12px;background:#185FA5;color:#fff;cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(24,95,165,.25)}
   .run-btn button:active{opacity:.85;transform:scale(.99)}
 
   /* ── 결과 카드 ── */
@@ -148,14 +148,14 @@
     <div class="filter-row" id="f-per"></div>
   </div>
 
+  <!-- 실행 버튼 (필터 바로 아래 고정) -->
+  <div class="run-btn">
+    <button onclick="runMatch()">최적 브랜드 매칭 실행</button>
+  </div>
+
   <!-- 결과 영역 -->
   <div id="results"></div>
 
-</div>
-
-<!-- 고정 실행 버튼 -->
-<div class="run-btn">
-  <button onclick="runMatch()">최적 브랜드 매칭 실행</button>
 </div>
 
 <script>
